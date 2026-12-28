@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="login-card">
+            <div class="logo">S</div>
+            <h1 id="heading">Welcome Back</h1>
+            <p class="subtitle" id="subtitle">Login to your secure account</p>
+
+            <div class="tabs">
+                <button id="loginTab" class="tab active" type="button">Login</button>
+                <button id="registerTab" class="tab" type="button">Register</button>
+            </div>
+
+            <form id="authForm">
+                <div id="nameGroup" class="form-group hidden">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" id="submitBtn" class="submit-btn">Login</button>
+            </form>
+
+            <p id="message" class="message"></p>
+            <p class="footer-text">Protected with secure authentication</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
